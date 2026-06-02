@@ -1,0 +1,6 @@
+{
+  "name": "CareerML Dashboard",
+  "description": "An interactive classical machine learning sandbox and student job market trend predictor. Train models from scratch, visualize real-time training steps, and predict career paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
